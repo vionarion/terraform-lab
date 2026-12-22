@@ -1,6 +1,6 @@
-![cloudru-lab-terraform](assets/banner.svg)
+![terraform-lab](assets/banner.svg)
 
-# cloudru-lab-terraform
+# terraform-lab
 
 ![ci](https://github.com/vionarion/terraform-lab/actions/workflows/ci.yml/badge.svg)
 ![license](https://img.shields.io/github/license/vionarion/terraform-lab)
